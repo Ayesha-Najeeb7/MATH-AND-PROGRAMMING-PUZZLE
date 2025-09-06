@@ -1,0 +1,14 @@
+What is OOP?
+Define Encapsulation?
+What is Polymorphism?
+Define  Abstraction?
+Define Inheritance?
+Define Class?
+What is a Constructor?
+Define Destructor?
+Define Method?
+What is IDE Integrated?
+What is pf?
+
+
+
